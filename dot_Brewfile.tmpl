@@ -5,7 +5,7 @@
 # ── Taps ────────────────────────────────────────────────────────────────
 tap "heroku/brew"
 tap "stripe/stripe-cli"
-tap "docdyhr/tap"
+tap "anomalyco/tap"
 {{ if eq .profile "work" -}}
 tap "dopplerhq/cli"
 {{ end -}}
@@ -42,10 +42,6 @@ brew "zsh-autosuggestions"
 brew "zsh-syntax-highlighting"
 brew "terminal-notifier"
 brew "herdr"
-
-# ── MCP servers ─────────────────────────────────────────────────────────
-# Needs MacWhisper's CLI enabled (Settings → Advanced → Command-Line Tool).
-brew "docdyhr/tap/macwhisper-mcp-server"
 
 # ── Languages & build ───────────────────────────────────────────────────
 # Toolchain and native-extension deps only; runtime versions belong to mise.
@@ -112,6 +108,8 @@ cask "claude"
 cask "google-gemini"
 cask "cleanshot"
 cask "codexbar"
+# Hex dictation (Anomaly). Not the older kitlangton-hex; both install Hex.app.
+cask "anomalyco/tap/hex"
 cask "maccy"
 cask "vivid-app"
 cask "languagetool-desktop"
